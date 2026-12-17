@@ -413,6 +413,14 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
   <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/top-langs/?username=viochris&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="330" height="195" />
 </div>
 
+<br>
+
+<div align="center">
+  <a href="https://www.kaggle.com/viochristian">
+    <img src="https://raw.githubusercontent.com/viochris/viochris/main/assets/kaggle-card.svg" alt="Kaggle Profile @viochristian" />
+  </a>
+</div>
+
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=70&section=header&text=WEEKLY%20CODING%20ACTIVITY&fontSize=24&fontColor=ffffff&fontAlignY=55" width="100%"/>
 </div>

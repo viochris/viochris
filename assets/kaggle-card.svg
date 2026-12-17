@@ -1,0 +1,37 @@
+<svg width="600" height="155" viewBox="0 0 600 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="599" height="154" rx="10" fill="#141321" stroke="rgba(167,139,250,0.28)" />
+  <rect x="18" y="20" width="44" height="44" rx="10" fill="rgba(32,190,255,0.14)" stroke="rgba(32,190,255,0.45)" />
+  <text x="40" y="50" text-anchor="middle" fill="#20BEFF" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="26" font-weight="800">k</text>
+
+  <text x="76" y="38" fill="#ffffff" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="19" font-weight="700">
+    Kaggle Profile · @viochristian
+  </text>
+  <text x="76" y="60" fill="#c4b5fd" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="13.5" font-weight="500">
+    Applied ML Notebooks · EDA · Tabular Benchmarks · Recommender Systems
+  </text>
+
+  <rect x="444" y="22" width="136" height="30" rx="15" fill="rgba(139,92,246,0.2)" stroke="#8B5CF6" />
+  <text x="512" y="42" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="12.5" font-weight="600">
+    View Kaggle →
+  </text>
+
+  <line x1="18" y1="82" x2="582" y2="82" stroke="rgba(167,139,250,0.18)" />
+
+  <text x="20" y="106" fill="#a9fef7" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="13" font-weight="600">
+    Featured Notebooks:
+  </text>
+  <rect x="20" y="117" width="176" height="24" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(32,190,255,0.3)" />
+  <text x="108" y="133" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="11.5">
+    Medical Cost Prediction
+  </text>
+
+  <rect x="206" y="117" width="182" height="24" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(32,190,255,0.3)" />
+  <text x="297" y="133" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="11.5">
+    Movie Recommender (SVD)
+  </text>
+
+  <rect x="398" y="117" width="184" height="24" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(32,190,255,0.3)" />
+  <text x="490" y="133" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="11.5">
+    PySpark ALS Recommender
+  </text>
+</svg>
