@@ -496,6 +496,16 @@ Swift                    1 repo              ░░░░░░░░░░░�
  Last Updated on 01/11/2026 03:28:47 UTC
 <!--END_SECTION:waka-->
 
+<br>
+
+### 🎧 Coding Soundtrack (Spotify)
+
+<div align="center">
+  <a href="https://open.spotify.com/">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=pu9mgp8arj1yekk1euau53h6j&cover_image=true&theme=default&show_offline=true&background_color=141321&bar_color=8b5cf6&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+  </a>
+</div>
+
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=70&section=header&text=GITHUB%20TROPHIES%20%2B%20CONTRIBUTION&fontSize=22&fontColor=ffffff&fontAlignY=55" width="100%"/>
 </div>
