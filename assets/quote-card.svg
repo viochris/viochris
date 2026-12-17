@@ -1,0 +1,13 @@
+<svg width="600" height="145" viewBox="0 0 600 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="599" height="144" rx="10" fill="#141321" stroke="rgba(167,139,250,0.22)" />
+  <text x="26" y="48" fill="#f8d847" font-family="Georgia, serif" font-size="30" font-weight="bold">“</text>
+  <text x="44" y="50" fill="#a9fef7" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="19" font-style="italic" font-weight="500">
+    Data is the new oil, but it's useless without
+  </text>
+  <text x="44" y="78" fill="#a9fef7" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="19" font-style="italic" font-weight="500">
+    the engine to refine it.<tspan fill="#f8d847" font-family="Georgia, serif" font-size="26" font-style="normal" font-weight="bold">”</tspan>
+  </text>
+  <text x="572" y="118" text-anchor="end" fill="#fe428e" font-family="Segoe UI, Poppins, Arial, sans-serif" font-size="16" font-style="italic" font-weight="500">
+    - Vio
+  </text>
+</svg>

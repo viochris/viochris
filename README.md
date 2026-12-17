@@ -567,8 +567,8 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ---
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Dev Quote" />
+  <br><br>
+  <img src="https://raw.githubusercontent.com/viochris/viochris/main/assets/quote-card.svg" alt="Data is the new oil, but it's useless without the engine to refine it." />
 </div>
-
-*"Data is the new oil, but it's useless without the engine to refine it."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
