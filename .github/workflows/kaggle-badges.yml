@@ -33,8 +33,9 @@ jobs:
 
       - name: Commit and Push SVG files
         run: |
+          ls -la
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add ./kaggle-badges/* ./kaggle-plates/*
+          git add -A
           git commit -m "chore(kaggle): update generated Kaggle SVG badges" || echo "No changes to commit"
           git push
