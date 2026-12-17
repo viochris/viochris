@@ -195,7 +195,7 @@ flowchart LR
 
 ### 🚀 Featured Projects
 
-Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, and software engineering projects, organized by domain. It spans academic paper replications, clinical risk models with LIME explainability, multi-architecture RAG benchmarks, LangGraph SQL agents, Dockerized FastAPI microservices, Prefect automation bots, BI dashboards, and interactive web applications. Expand any category below to view the full project table and live demos:
+Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, and software engineering projects, organized by domain. It spans academic paper replications, clinical risk models with LIME explainability, multi-architecture RAG benchmarks, LangGraph SQL agents, Dockerized FastAPI microservices, Prefect automation bots, BI dashboards, and interactive web applications. Each category highlights up to 5 projects directly, with additional projects neatly expandable below:
 
 **🌟 Top Repositories:**
 
@@ -213,13 +213,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 <br>
 
+<!-- PROJECTS:START -->
+
 #### 🤖 GenAI & Interactive Applications
 *Interactive AI agents, multimodal Q&A systems, and RAG applications built with LlamaIndex, LangGraph, LangChain, CrewAI, ChromaDB Cloud, Neo4j, and PostgreSQL, featuring cross-encoder reranking, Arize Phoenix tracing, and token/cost benchmarking.*
 
 ![Projects](https://img.shields.io/badge/19_Projects-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
-
-<details>
-<summary><strong>📂 View all 19 GenAI & Interactive Applications</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -228,6 +227,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[YouTube Hybrid RAG Chatbot](https://github.com/viochris/youtube-hybrid-rag-llamaindex)** | GenAI / Hybrid RAG | LlamaIndex, ChromaDB Cloud, Neo4j, Gemini, LiteLLM | **Vector Search and Knowledge Graph, Fused.** The Hybrid version of the series: the LLM writes extra variants of each question, every variant is searched in both ChromaDB Cloud and a Neo4j graph, and the results are merged with **Reciprocal Rank Fusion** before cross-encoder reranking. Features persistent PostgreSQL memory, **Arize Phoenix** tracing, and per-turn token and cost reporting. *(See the [Vector version](https://github.com/viochris/youtube-vector-rag-llamaindex) and the [Graph version](https://github.com/viochris/youtube-graph-rag-llamaindex), and the [benchmark](https://github.com/viochris/rag-token-benchmark-vector-graph-hybrid) that compares all three)*. |
 | **[NL2SQL (All Schema Context)](https://github.com/viochris/nl2sql-all-schema-llamaindex)** | GenAI / Text-to-SQL | LlamaIndex, LiteLLM, Gemini, PostgreSQL | **Full-Schema Text-to-SQL.** Two CLI scripts, single-turn and multi-turn, that give Gemini the schema of every database table through LlamaIndex's `NLSQLTableQueryEngine`, with no vector database and no embedding model. Hand-written table descriptions are forced into the prompt so the generated SQL respects exact column spellings and value formats. The chat version stores its history in PostgreSQL to handle follow-up questions. Features LiteLLM model fallback, **Arize Phoenix** tracing, per-question token and cost reporting, and runs on PostgreSQL or the included SQLite sample. *(See the [Selected Schema version](https://github.com/viochris/nl2sql-selected-schema-llamaindex) for the retrieval-based alternative)*. |
 | **[NL2SQL (Selected Schema Retrieval)](https://github.com/viochris/nl2sql-selected-schema-llamaindex)** | GenAI / Text-to-SQL | LlamaIndex, ChromaDB Cloud, Gemini, PostgreSQL | **Schema-Retrieval Text-to-SQL.** Two CLI scripts, single-turn and multi-turn, that embed each table's hand-written description in ChromaDB Cloud and retrieve only the top 3 closest schemas per question, so the LLM writes SQL from just the tables it needs. The chat version keeps its history in PostgreSQL to handle follow-up questions. Features **Index-Once Ingestion**, LiteLLM model fallback, **Arize Phoenix** tracing, per-question token and cost reporting, and the generated SQL with its source rows printed behind every answer. Includes a SQLite sample database. *(See the [All Schema version](https://github.com/viochris/nl2sql-all-schema-llamaindex) for the variant without a vector database)*. |
+
+<details>
+<summary><strong>📂 Show 14 more GenAI & Interactive Applications (19 total)</strong></summary>
+
+| Project Name | Domain | Key Tech | Description |
+| :--- | :---: | :---: | :--- |
 | **[LlamaIndex RAG & Agents Practice](https://github.com/viochris/llamaindex-rag-agents-practice)** | GenAI / RAG Practice | LlamaIndex, ChromaDB, Gemini, Cross-Encoder | **Step-by-Step LlamaIndex Practice.** Six progressive CLI scripts, from a basic RAG query engine, through chunking, saved indexes, and local ChromaDB, to a context chat engine with memory and finally **FunctionAgent** and **ReActAgent** over two reranked document collections. Includes a limitations analysis (RAM and file-based storage) plus notes and code for moving to server-based storage. |
 | **[Website Reader RAG Chatbot](https://github.com/viochris/website-reader-rag-chatbot)** | GenAI / RAG | LlamaIndex, ChromaDB Cloud, Gemini, Trafilatura | **Web Page Q&A Engine.** A CLI RAG chatbot that scrapes web pages with Trafilatura, indexes them in ChromaDB Cloud, and answers strictly from the page content using cross-encoder reranking and persistent PostgreSQL memory. Features **Idempotent Ingestion** (scrape and embed once, reuse on later runs) and categorized error handling. |
 | **[YouTube Multimodal RAG Chatbot](https://github.com/viochris/youtube-multimodal-rag-chatbot)** | GenAI / Multimodal RAG | LlamaIndex, CLIP, ChromaDB Cloud, Gemini 2.5 Flash | **Chat with a Video's Transcript *and* Frames.** A CLI assistant that downloads a YouTube video, then indexes its transcript (Gemini embeddings) and sampled frames (CLIP) as separate ChromaDB collections and answers from both. Features cross-encoder reranking, persistent PostgreSQL memory, **Arize Phoenix** tracing, per-turn token/cost reporting, and the exact source nodes printed behind every answer. |
@@ -250,9 +255,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 ![Projects](https://img.shields.io/badge/6_Projects-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
 
-<details>
-<summary><strong>📂 View all 6 Backend & Deployment (MLOps) Projects</strong></summary>
-
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Maternal Health Risk API](https://github.com/viochris/Maternal-Health-Risk-API)** | API / MLOps | FastAPI, Pydantic, CatBoost, LIME | **Explainable Risk-Triage Microservice.** A RESTful backend serving a tuned CatBoost classifier via `/predict` and `/explain` endpoints, returning both a risk classification and an interactive LIME explanation. Features strict Pydantic input validation against clinical vital-sign bounds and structured, multi-category error handling. |
@@ -260,6 +262,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[Portfolio API (Backend)](https://github.com/viochris/silvio-portfolio-api)** | Backend / API | FastAPI, Docker, FAISS | **Headless RAG Engine.** The high-performance backend serving the portfolio data. Features **Swagger UI** for testing, structured JSON responses with **Source Citations**, and fully Dockerized deployment on Hugging Face Spaces. *[Live Demo](https://silvio0-silvio-portfolio-api.hf.space/docs)* |
 | **[Stuntify API (MLOps)](https://github.com/viochris/Stuntify-API)** | API / MLOps | FastAPI, Pydantic, Scikit-Learn | **High-Performance Engine.** A robust inference system using **FastAPI** to serve real-time stunting predictions. Features strict **Type Coercion**, multi-artifact orchestration, and interactive Swagger documentation. *(Note: Trained on synthetic data and for demonstration purposes only)*. *[Live Demo](https://silvio0-stunting-api.hf.space/docs)* |
 | **[Insightify API (NLP)](https://github.com/viochris/Insightify-Sentiment-API)** | NLP / API | FastAPI, Transformers, Pandas | **Dual-Lingual Analytics.** NLP microservice for **English & Indonesian** sentiment using **RoBERTa**. Features **Batch Processing** (Excel/CSV), N-Gram keyword extraction, and automated text statistics. *[Live Demo](https://silvio0-simple-sentiment-analyst.hf.space/docs)* |
+
+<details>
+<summary><strong>📂 Show 1 more Backend & Deployment (MLOps) (6 total)</strong></summary>
+
+| Project Name | Domain | Key Tech | Description |
+| :--- | :---: | :---: | :--- |
 | **[Stunting Prediction API](https://github.com/viochris/API-Stuntify)** | API / MLOps | Flask, Python | **Deployment.** Serving the stunting prediction model as a **RESTful API** for real-time inference using Flask. *[Live Demo](https://silvio0-api-stuntify.hf.space)* |
 
 </details>
@@ -269,9 +277,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 ![Projects](https://img.shields.io/badge/15_Projects-6D28D9?style=flat-square&logo=prefect&logoColor=white)
 
-<details>
-<summary><strong>📂 View all 15 Automation & Orchestration Projects</strong></summary>
-
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[NovaCal AI (Stateful Telegram)](https://github.com/viochris/telegram-calendar-ai-bot)** | GenAI / Assistant | LangChain, SQL, Gemini Flash | **Stateful Calendar Assistant.** An advanced Telegram bot featuring an SQL-backed conversational memory architecture. Enables natural, multi-turn dialogue for Google Calendar management (CRUD) without losing context between messages. <br>⚠️ *Note: Please read the repository disclaimers. Due to high API quota consumption and memory constraints, this version is highly recommended as an educational resource rather than for daily practical use. For actual daily practical use, please use the **[Stateless Edition](https://github.com/viochris/NovaCal-AI-Telegram)**. You can also try the new **[Ephemeral Edition](https://github.com/viochris/NovaCal-Ephemeral-AI)** if you want a balanced middle-ground with temporary RAM memory.* |
@@ -279,6 +284,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[NovaCal AI (Stateless Telegram)](https://github.com/viochris/NovaCal-AI-Telegram)** | GenAI / Assistant | LangChain, PTB, Gemini Flash | **Zero-Memory Calendar Assistant.** A lightning-fast, stateless Telegram bot utilizing LangChain and Gemini to manage Google Calendar events via strict tool-calling. Optimized for quick, single-turn executions with maximum token efficiency. |
 | **[NovaCal AI (Streamlit Edition)](https://github.com/viochris/NovaCal-AI-Streamlit)** | AI Dashboard | Streamlit, LangChain, Gemini | **Interactive AI Calendar Dashboard.** A web-based visual interface for intelligent calendar management. Features a stateful LangChain agent utilizing a session-based conversational memory buffer to handle complex scheduling requests alongside a dynamic UI. *[Live Demo](https://novacal-ai-app.streamlit.app/)* |
 | **[NovaTasks AI (Ephemeral Telegram)](https://github.com/viochris/NovaTasks-AI-Telegram)** | GenAI / Assistant | LangChain, RAM, Gemini Flash | **Slot-Filling Tasks Assistant.** A conversational Telegram bot integrated with Google Tasks. Built using LangChain and Google Gemini, it utilizes an ephemeral RAM-based memory architecture to intuitively handle complex, multi-turn to-do list management (CRUD) while aggressively saving API tokens and preventing AI hallucinations. |
+
+<details>
+<summary><strong>📂 Show 10 more Automation & Orchestration (15 total)</strong></summary>
+
+| Project Name | Domain | Key Tech | Description |
+| :--- | :---: | :---: | :--- |
 | **[NovaMail AI (Gmail Autoresponder)](https://github.com/viochris/NovaMail-AI-Autoresponder)** | GenAI / Email | Gmail API, Gemini Flash, Requests | **Autonomous Inbox Assistant.** An automated bot that continuously checks your Gmail for new messages. It uses Gemini AI to read the emails and automatically send smart, professional replies. It keeps the replies neatly organized in the original email thread and instantly sends you a summary report on Telegram. This is a general-purpose implementation; for further customization, please refer to the repository README. |
 | **[Daily Agenda Broadcaster](https://github.com/viochris/auto-daily-scheduler)** | Automation | Python, Google Calendar API | **Scheduled Notification Engine.** An automated workflow that triggers at designated intervals to fetch the day's upcoming events directly from Google Calendar and dispatches a clean, formatted briefing to a designated Telegram chat. |
 | **[AI Vision Generator](https://github.com/viochris/telegram-image-generator)** | GenAI / Vision | PTB, Hugging Face, SDXL | **Text-to-Image Telegram Bot.** Integrates with the Hugging Face Inference API (`stabilityai/stable-diffusion-xl-base-1.0`) to instantly render high-quality images based on user text prompts and seamlessly deliver them directly back to the Telegram chat. |
@@ -297,9 +308,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 ![Projects](https://img.shields.io/badge/14_Projects-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
 
-<details>
-<summary><strong>📂 View all 14 Data Science Projects</strong></summary>
-
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Medical Cost Prediction](https://github.com/viochris/medical-cost-prediction)** | Tabular / Regression | Random Forest, LightGBM, Optuna, LIME | **9-Model Regression Benchmark.** Compared 9 regressors to predict medical insurance charges, tuned the top two (Random Forest, LightGBM) across GridSearchCV, RandomizedSearchCV, and Optuna, then added LightGBM quantile regression for prediction intervals and LIME for per-patient explainability. *[Kaggle Notebook](https://www.kaggle.com/code/viochristian/medical-cost-prediction)* |
@@ -307,6 +315,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[Movie Recommendation (ALS / PySpark)](https://github.com/viochris/movie-recommendation-als)** | Tabular / Distributed | PySpark MLlib, ALS, CrossValidator | **Distributed Collaborative Filtering.** The Spark-based companion to the SVD recommender above, solving the same MovieLens recommendation problem with Alternating Least Squares (ALS) matrix factorization, built to scale beyond what a single-machine library can handle. *[Kaggle Notebook](https://www.kaggle.com/code/viochristian/movie-recomendation-als)* |
 | **[Maternal Health Risk (Research)](https://github.com/viochris/Maternal-Health-Risk-Model-Research)** | Tabular | CatBoost, imbalanced-learn, LIME | **Clinical Risk Benchmarking.** Compared 6 classifiers against 6 class-imbalance handling techniques to predict maternal health risk from vital signs, then tuned and interpreted the best model with LIME. *(Trained on the UCI Maternal Health Risk dataset from rural Bangladesh)*. |
 | **[Maternal Health Risk (Streamlit)](https://github.com/viochris/Maternal-Health-Risk-Streamlit)** | Tabular / App | Streamlit, CatBoost, LIME | **Dual-Architecture Demo App.** Two parallel Streamlit dashboards for the same risk model: a self-contained version running inference in-process, and a client version consuming a separate FastAPI backend, illustrating monolithic vs. decoupled deployment patterns side by side. |
+
+<details>
+<summary><strong>📂 Show 9 more Data Science (Applied ML & Model Building) (14 total)</strong></summary>
+
+| Project Name | Domain | Key Tech | Description |
+| :--- | :---: | :---: | :--- |
 | **[Maternal Health Risk (Gradio)](https://github.com/viochris/Maternal-Health-Risk-Gradio)** | Tabular / App | Gradio, CatBoost, LIME | **Dual-Architecture Demo App.** The Gradio counterpart to the Streamlit app above, offering the same in-process vs. API-client comparison with a Gradio-based UI and embedded LIME explanations. |
 | **[Maternal Health Risk (Binary + LIME)](https://github.com/viochris/maternal_health_risk_streamlit_2_target_lime)** | Tabular / App | Streamlit, AdaBoost, LIME | **Single-Patient Risk Triage App.** A monolithic Streamlit dashboard predicting a binary (Low Risk / Elevated Risk) maternal health classification from six vitals, with an instant LIME explanation rendered alongside every prediction. *[Live Demo](https://maternal-health-risk-2-target-lime.streamlit.app/)* |
 | **[Depression Predictor](https://github.com/viochris/Depression-Prediction)** | Tabular | Scikit-Learn, Streamlit, ImbPipeline | **Comparative ML Pipeline.** An end-to-end web app demonstrating a complete workflow: baseline modeling, handling rare categories, and addressing class imbalance. *(Note: Developed for a university assignment to demonstrate preprocessing techniques).* *[Live Demo](https://depression-prediction-form.streamlit.app/)* |
@@ -324,23 +338,15 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 ![Projects](https://img.shields.io/badge/2_Projects-6D28D9?style=flat-square&logo=tableau&logoColor=white)
 
-<details>
-<summary><strong>📂 View all 2 Data Analytics & Visualization Projects</strong></summary>
-
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Supermarket Sales Dashboard](https://public.tableau.com/views/SupermarketSalesDashboard_17081427139270/Dashboard1)** | Retail Analytics | Tableau Public | **Sales & Operations.** Dashboard monitoring Total Sales, COGS, and Customer Ratings across major cities. Features breakdown by **Payment Methods** (E-wallet/Cash) and **Product Line** performance. |
 | **[Bike Sales Dashboard](https://public.tableau.com/views/BikeSalesDashboard_17081369078430/Dashboard1)** | Executive Sales | Tableau Public | **Revenue Tracker.** High-level executive view of Revenue and Unit Sales. Analyzes performance by **US States**, **Brand Names**, and identifies **Top 10 High-Value Customers**. |
 
-</details>
-
 #### 🎨 Vibe Coding Projects
 *Interactive web apps, from front-end-only experiences to full-stack platforms, built end-to-end through "vibe coding" (AI-assisted, prompt-driven development in Google AI Studio with Gemini), showcasing versatility beyond my core Data Science/AI focus.*
 
 ![Projects](https://img.shields.io/badge/12_Projects-A78BFA?style=flat-square&logo=google&logoColor=white)
-
-<details>
-<summary><strong>📂 View all 12 Vibe Coding Projects</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -349,6 +355,12 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[LinkNest (Link-in-Bio Platform)](https://github.com/viochris/linknest-link-in-bio)** | Vibe Coding / Full-Stack App | React, TypeScript, Supabase, Gemini | **Full-Stack Link-in-Bio Platform.** A customizable link-in-bio platform with a public profile page and a Supabase-backed admin dashboard, featuring AI-generated link descriptions, a Google Search powered Discover tab, broken-link checks, password-protected pages, dynamic Open Graph previews, and click analytics. *[Live Demo](https://linknest-link-in-bio.vercel.app/)* |
 | **[AutoVista Motors (Car Dealership Showcase)](https://github.com/viochris/autovista-car-dealership)** | Vibe Coding / Web App | React, TypeScript, Vite, Tailwind CSS | **Multipage Car Dealership Showcase.** A fictional 7-page dealership site with a 24-vehicle lineup, featuring live search, sorting, budget filtering, side-by-side vehicle comparison, a working financing calculator, and a multi-layer parallax homepage, built as a front-end design showcase. *[Live Demo](https://autovista-car-dealership.vercel.app/)* |
 | **[Hanami (Japan Destination Showcase)](https://github.com/viochris/hanami-japan-showcase)** | Vibe Coding / Web App | React, TypeScript, Tailwind CSS, Leaflet | **Japan Travel Journal Showcase.** A fictional 7-page Japan travel journal with 16 destinations, four seasonal themes that restyle the whole site, an interactive regional map, a drag-and-drop itinerary builder, six sample travel packages, and a searchable travel tips guide and FAQ, built as a front-end design showcase. *[Live Demo](https://hanami-japan-showcase.vercel.app/)* |
+
+<details>
+<summary><strong>📂 Show 7 more Vibe Coding Projects (12 total)</strong></summary>
+
+| Project Name | Domain | Key Tech | Description |
+| :--- | :---: | :---: | :--- |
 | **[Skycast (Weather Dashboard)](https://github.com/viochris/skycast-weather-dashboard)** | Vibe Coding / Web App | React, TypeScript, Vite, Open-Meteo API | **Live Weather Dashboard.** A weather dashboard with hourly and 7-day forecasts, air quality, rule-based alerts and outfit tips, a live rain radar, side-by-side city comparison, a historical climate view, and ambient sounds that match the weather, generated live with the Web Audio API. No backend and no API key needed. *[Live Demo](https://skycast-weather-dashboard-one.vercel.app/)* |
 | **[Botanica AI (Plant Care App)](https://github.com/viochris/botanica-ai)** | Vibe Coding / Full-Stack App | React, TypeScript, Express, Gemini | **Full-Stack Plant Care Companion.** A React web app with an Express API proxy that identifies a plant from a photo, diagnoses leaf health, and generates an 8-point care plan, featuring a My Garden watering tracker, **Dr. Flora**, a multi-turn AI botanist chat, a potting-soil calculator, structured JSON output, cascaded Gemini model fallback, and rate-limited server-side API calls. *[Live Demo](https://botanica-ai-mu.vercel.app/)* |
 | **[Astralis (Stellar Evolution Atlas)](https://github.com/viochris/Astralis)** | Vibe Coding / Web App | React, TypeScript, Tailwind CSS, WebGL | **Interactive Astrophysics Atlas.** An educational web app about how stars work and change over their lifetimes. It has an explorer for the four inner layers of a star, a 3D star you can drag and rotate for each spectral class from O to M, a five-stage guide to the life cycle of a star, a list of famous stars, and a filterable gallery of NASA, JWST, Hubble, and ESO images. The 3D star uses a custom WebGL shader instead of a 3D library, and the whole site needs no backend or API key. *[Live Demo](https://astralis-alpha.vercel.app)* |
@@ -364,9 +376,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 ![Projects](https://img.shields.io/badge/2_Projects-8B5CF6?style=flat-square&logo=probot&logoColor=white)
 
-<details>
-<summary><strong>📂 View all 2 Experimental & Fun Projects</strong></summary>
-
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Conversational AI Agent](https://github.com/viochris/Simple-AI-Girlfriend)** | GenAI / Persona | Streamlit, Gemini LLM | **Roleplay Chatbot.** An engaging AI companion simulating a romantic partner using **Google Gemini**, featuring persistent memory and dynamic persona adaptation. |
@@ -374,7 +383,7 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 
 > **⚠️ Disclaimer:** These projects are created purely for **educational purposes and fun**. They are provided "as-is" without warranty of any kind. The author is not responsible for any security vulnerabilities, data loss, or misuse resulting from the deployment of this code. **Not intended for production use.**
 
-</details>
+<!-- PROJECTS:END -->
 
 ---
 
