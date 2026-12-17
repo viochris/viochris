@@ -42,19 +42,19 @@
   <rect x="26" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
   <circle cx="44" cy="142" r="4" fill="#20BEFF" />
   <text x="58" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
-    Salary Prediction
+    Stunting Prediction
   </text>
 
   <rect x="286" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
   <circle cx="304" cy="142" r="4" fill="#20BEFF" />
   <text x="318" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
-    Stunting Prediction
+    Customer Stay or Churn
   </text>
 
   <rect x="546" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
   <circle cx="564" cy="142" r="4" fill="#20BEFF" />
   <text x="578" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
-    Customer Stay or Churn
+    Salary Prediction
   </text>
 
   <!-- Row 2 (3 Equal Pills) -->
