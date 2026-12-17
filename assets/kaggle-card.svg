@@ -1,6 +1,6 @@
-<svg width="814" height="206" viewBox="0 0 814 206" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="814" height="218" viewBox="0 0 814 218" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="kaggleCardBg" x1="0" y1="0" x2="814" y2="206" gradientUnits="userSpaceOnUse">
+    <linearGradient id="kaggleCardBg" x1="0" y1="0" x2="814" y2="218" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#141321" />
       <stop offset="100%" stop-color="#1a1630" />
     </linearGradient>
@@ -10,49 +10,69 @@
     </linearGradient>
   </defs>
 
-  <rect x="0.5" y="0.5" width="813" height="205" rx="12" fill="url(#kaggleCardBg)" stroke="rgba(167,139,250,0.28)" />
+  <rect x="0.5" y="0.5" width="813" height="217" rx="12" fill="url(#kaggleCardBg)" stroke="rgba(167,139,250,0.28)" />
 
   <!-- Kaggle Emblem -->
-  <rect x="26" y="22" width="44" height="44" rx="11" fill="rgba(32,190,255,0.12)" stroke="rgba(32,190,255,0.45)" />
-  <text x="48" y="52" text-anchor="middle" fill="#20BEFF" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="800">k</text>
+  <rect x="26" y="24" width="46" height="46" rx="12" fill="rgba(32,190,255,0.12)" stroke="rgba(32,190,255,0.45)" />
+  <text x="49" y="55" text-anchor="middle" fill="#20BEFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">k</text>
 
   <!-- Title & Subtitle -->
-  <text x="84" y="40" fill="#fe428e" font-family="Segoe UI, Arial, sans-serif" font-size="19.5" font-weight="700">
+  <text x="88" y="42" fill="#fe428e" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">
     Kaggle <tspan fill="#ffffff">· @viochristian</tspan>
   </text>
-  <text x="84" y="61" fill="#a9fef7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
-    Data Scientist | Tabular &amp; NLP Focus · Kaggler
+  <text x="88" y="65" fill="#a9fef7" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="500">
+    30 Notebooks · 94 Upvotes · 376 Forks · Tabular &amp; NLP Focus
   </text>
 
   <!-- CTA Pill -->
-  <rect x="652" y="27" width="136" height="34" rx="17" fill="url(#kaggleBtn)" stroke="rgba(196,181,253,0.45)" />
-  <text x="720" y="49" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">
+  <rect x="652" y="30" width="136" height="34" rx="17" fill="url(#kaggleBtn)" stroke="rgba(196,181,253,0.45)" />
+  <text x="720" y="52" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">
     View Profile →
   </text>
 
   <!-- Divider -->
-  <line x1="26" y1="82" x2="788" y2="82" stroke="rgba(167,139,250,0.18)" />
+  <line x1="26" y1="88" x2="788" y2="88" stroke="rgba(167,139,250,0.18)" />
 
-  <!-- 4 Stat Boxes -->
-  <rect x="26" y="96" width="178" height="54" rx="9" fill="rgba(255,255,255,0.035)" stroke="rgba(167,139,250,0.22)" />
-  <text x="44" y="121" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">30</text>
-  <text x="44" y="139" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Public Notebooks</text>
+  <!-- Label -->
+  <text x="26" y="113" fill="#f8d847" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">
+    PINNED NOTEBOOKS
+  </text>
 
-  <rect x="220" y="96" width="178" height="54" rx="9" fill="rgba(255,255,255,0.035)" stroke="rgba(167,139,250,0.22)" />
-  <text x="238" y="121" fill="#f8d847" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">94</text>
-  <text x="238" y="139" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Total Upvotes</text>
+  <!-- Row 1 (3 Equal Pills) -->
+  <rect x="26" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="44" cy="142" r="4" fill="#20BEFF" />
+  <text x="58" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Salary Prediction
+  </text>
 
-  <rect x="414" y="96" width="178" height="54" rx="9" fill="rgba(255,255,255,0.035)" stroke="rgba(167,139,250,0.22)" />
-  <text x="432" y="121" fill="#a9fef7" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">376</text>
-  <text x="432" y="139" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Total Forks</text>
+  <rect x="286" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="304" cy="142" r="4" fill="#20BEFF" />
+  <text x="318" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Stunting Prediction
+  </text>
 
-  <rect x="608" y="96" width="180" height="54" rx="9" fill="rgba(255,255,255,0.035)" stroke="rgba(167,139,250,0.22)" />
-  <text x="626" y="121" fill="#20BEFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">2 · 2</text>
-  <text x="626" y="139" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="500">Datasets · Writeups</text>
+  <rect x="546" y="126" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="564" cy="142" r="4" fill="#20BEFF" />
+  <text x="578" y="147" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Customer Stay or Churn
+  </text>
 
-  <!-- Bottom Highlights -->
-  <text x="26" y="180" fill="#f8d847" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">TOP NOTEBOOKS:</text>
-  <text x="142" y="180" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500">
-    Salary Prediction (12▲)  ·  BISINDO Sign Language (12▲)  ·  Stunting Prediction (7▲)
+  <!-- Row 2 (3 Equal Pills) -->
+  <rect x="26" y="168" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="44" cy="184" r="4" fill="#20BEFF" />
+  <text x="58" y="189" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Medical Cost Prediction
+  </text>
+
+  <rect x="286" y="168" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="304" cy="184" r="4" fill="#20BEFF" />
+  <text x="318" y="189" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Movie Recommender (SVD)
+  </text>
+
+  <rect x="546" y="168" width="242" height="32" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(32,190,255,0.32)" />
+  <circle cx="564" cy="184" r="4" fill="#20BEFF" />
+  <text x="578" y="189" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    Movie Recommender (ALS)
   </text>
 </svg>
