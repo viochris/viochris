@@ -13,24 +13,11 @@
 
 <br>
 
-<a href="https://silvio-ai-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/silvio-christian-joe">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:viochristian12@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/viochris">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<a href="https://silvio-ai-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/silvio-christian-joe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMxLjY4IDAgMC0xLjY4LTEuNjgtMS42OGExLjY4IDEuNjggMCAwIDAgLTEuNjggMS42OGMwIC45My43NiAxLjY4IDEuNjggMS42OG0xLjM5IDkuOTRWOy45OUg1LjV2OC41MWgyLjc3eiIvPjwvc3ZnPg==&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:viochristian12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://github.com/viochris"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br><br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=viochris&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/viochris?style=for-the-badge&color=6d28d9&labelColor=1a1a1a&logo=github&logoColor=white)
-![Stars](https://img.shields.io/github/stars/viochris?style=for-the-badge&color=a78bfa&labelColor=1a1a1a&logo=github&logoColor=white&label=STARS)
+![Profile Views](https://komarev.com/ghpvc/?username=viochris&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS)&nbsp;![Followers](https://img.shields.io/github/followers/viochris?style=for-the-badge&color=6d28d9&labelColor=1a1a1a&logo=github&logoColor=white)&nbsp;![Stars](https://img.shields.io/github/stars/viochris?style=for-the-badge&color=a78bfa&labelColor=1a1a1a&logo=github&logoColor=white&label=STARS)
 
 </div>
 
@@ -55,6 +42,18 @@
 I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswantoro (UDINUS)**, Indonesia, with a strong focus on **Data Science, Applied Machine Learning, NLP, and Generative AI**. My work centers on turning raw, messy datasets and unstructured text into reliable, interpretable, and production-ready systems.
 
 Across my projects, I work across the full lifecycle from experimentation to deployment: building leakage-free **Tabular ML** pipelines with imbalance handling and LIME explainability, engineering **Vector, Graph, and Hybrid RAG** architectures with cross-encoder reranking and token/cost benchmarking, orchestrating **Agentic AI & NL2SQL** workflows (LangGraph, LangChain, LlamaIndex, CrewAI), and shipping **FastAPI/Docker** microservices alongside automated **Prefect** and Telegram pipelines. I also write technical articles on **Medium** to break down practical ML pitfalls such as data leakage and encoding mistakes.
+
+```yaml
+# $ neofetch --vio
+Host:      Universitas Dian Nuswantoro (7th Semester)
+Role:      Data Science, NLP & GenAI Engineer
+Specialty: Tabular ML (Anti-Leakage), Hybrid RAG, Agentic AI
+Weapons:   Python, Scikit-Learn, LangGraph, LlamaIndex, FastAPI, Docker
+Tracing:   Arize Phoenix, LiteLLM, PostgreSQL Memory
+Exploring: DSPy, Langfuse, FastMCP
+Writing:   Medium (@silviochristian)
+Location:  Semarang, Indonesia (UTC+7)
+```
 
 ---
 ## 📚 Table of Contents
@@ -85,6 +84,27 @@ Across my projects, I work across the full lifecycle from experimentation to dep
 * **Natural Language Processing (NLP) & RAG Architectures:** Text classification, bilingual (English and Indonesian) sentiment analysis using Transformer models (RoBERTa, SBERT), and Retrieval-Augmented Generation (RAG) systems. I build and benchmark Vector, Graph (Neo4j), and Hybrid RAG pipelines with Reciprocal Rank Fusion, cross-encoder reranking, persistent PostgreSQL memory, and per-turn token/cost tracking.
 * **Agentic AI, Text-to-SQL & LLMOps:** Designing stateful, cyclic, and ReAct-based agents using LangGraph, LangChain, LlamaIndex, and CrewAI. This includes NL2SQL engines with schema retrieval and self-correction, multimodal video/document Q&A, LiteLLM model fallbacks, and observability/tracing through Arize Phoenix.
 * **MLOps, API Deployment & Workflow Automation:** Serving trained models and RAG engines as validated RESTful APIs using FastAPI, Flask, Pydantic, and Docker (deployed on Hugging Face Spaces and Streamlit Cloud), as well as building scheduled orchestration workflows with Prefect, Telegram bots, and Google Workspace APIs.
+
+#### 🗺️ My AI & ML Engineering Blueprint
+
+```mermaid
+flowchart LR
+    A["Raw Data & Documents<br/>(Tabular, PDF, Video, SQL)"] --> B["Leakage-Free ML<br/>(Post-Split Scaling, SMOTE, LIME)"]
+    A --> C["RAG Pipelines<br/>(Vector, Graph, Hybrid + Rerank)"]
+    B --> D["Inference APIs<br/>(FastAPI, Pydantic, Docker)"]
+    C --> E["Agentic Orchestration<br/>(LangGraph, LlamaIndex, CrewAI)"]
+    E --> D
+    E --> F["LLMOps & Tracing<br/>(Arize Phoenix, LiteLLM, Postgres)"]
+    D --> G["Apps & Automation<br/>(Streamlit, Prefect, Telegram)"]
+
+    style A fill:#2e1065,stroke:#a78bfa,color:#ffffff
+    style B fill:#4c1d95,stroke:#a78bfa,color:#ffffff
+    style C fill:#4c1d95,stroke:#a78bfa,color:#ffffff
+    style D fill:#5b21b6,stroke:#c4b5fd,color:#ffffff
+    style E fill:#5b21b6,stroke:#c4b5fd,color:#ffffff
+    style F fill:#6d28d9,stroke:#ddd6fe,color:#ffffff
+    style G fill:#7c3aed,stroke:#ede9fe,color:#ffffff
+```
 
 ---
 
@@ -517,22 +537,11 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ### 📫 Connect with Me & Resume
 
 <div align="center">
-  <a href="https://github.com/viochris/viochris/raw/main/Silvio%20Christian%2C%20Joe-resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Download_CV_(PDF)-ED2224?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Download CV" />
-  </a>
-  &nbsp;
-  <a href="https://drive.google.com/file/d/1l5XQPxIhVz3__JxGC1tDl7SR51d307Fk/view?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/View_on_Drive-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="View CV" />
-  </a>
-  
-  <br> 
-  <a href="mailto:viochristian12@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/silvio-christian-joe">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-
+  <a href="https://github.com/viochris/viochris/raw/main/Silvio%20Christian%2C%20Joe-resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Download_CV_(PDF)-ED2224?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Download CV" /></a>&nbsp;<a href="https://drive.google.com/file/d/1l5XQPxIhVz3__JxGC1tDl7SR51d307Fk/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/View_on_Drive-4285F4?style=for-the-badge&logo=google-drive&logoColor=white" alt="View CV" /></a>
+  <br><br>
+  <a href="mailto:viochristian12@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://www.linkedin.com/in/silvio-christian-joe"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMxLjY4IDAgMC0xLjY4LTEuNjgtMS42OGExLjY4IDEuNjggMCAwIDAgLTEuNjggMS42OGMwIC45My43NiAxLjY4IDEuNjggMS42OG0xLjM5IDkuOTRWOy45OUg1LjV2OC41MWgyLjc3eiIvPjwvc3ZnPg==&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://www.kaggle.com/viochristian"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>&nbsp;<a href="https://medium.com/@silviochristian"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <br><br>
+  <a href="https://youtube.com/@silviocodes"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>&nbsp;<a href="https://www.instagram.com/silvio.codes"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;<a href="https://x.com/SilvioCodes"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </div>
 
 <br>
@@ -546,6 +555,10 @@ Swift                    1 repo              ░░░░░░░░░░░�
 </div>
 
 ---
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Daily Dev Quote" />
+</div>
+
 *"Data is the new oil, but it's useless without the engine to refine it."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
