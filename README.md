@@ -195,6 +195,9 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 
 ![Projects](https://img.shields.io/badge/19_Projects-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
+<details>
+<summary><strong>📂 View all 19 GenAI & Interactive Applications</strong></summary>
+
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[YouTube Vector RAG Chatbot](https://github.com/viochris/youtube-vector-rag-llamaindex)** | GenAI / Vector RAG | LlamaIndex, ChromaDB Cloud, Gemini, LiteLLM | **Chat with a YouTube Video's Transcript.** A CLI RAG chatbot with a self-written transcript loader that embeds the captions in ChromaDB Cloud and answers strictly from the retrieved passages, using cross-encoder reranking and persistent PostgreSQL memory. Features **Ingest-Once** indexing, **Arize Phoenix** tracing, per-turn token and cost reporting, and the source nodes printed behind every answer. *(The Vector baseline of a three-architecture series. See the [Graph version](https://github.com/viochris/youtube-graph-rag-llamaindex) and the [Hybrid version](https://github.com/viochris/youtube-hybrid-rag-llamaindex))*. |
@@ -217,10 +220,15 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 | **[DocuChat AI (Long Context)](https://github.com/viochris/Gemini-Long-Context-Chat)** | GenAI / LLM | Gemini 2.5 Flash, Streamlit, Python | **Full Context Approach.** Analyzing entire PDFs without chunking (RAG alternative) using Gemini's massive context window. Features **Strict Language Enforcement** and real-time token monitoring. |
 | **[AI Recipe Generator](https://github.com/viochris/ai-recipe-generator)** | GenAI / Agent | LangChain, Gemini, Streamlit | **Agentic App.** Orchestrated a cooking assistant using **LangChain ReAct Agents** and **Gemini 2.5 Flash** to detect ingredients (Vision) and generate recipes with conversation memory. *[Live Demo](https://ai-recipe-generator-6fajjxbnjpb2dcnqjvvvvy.streamlit.app/)* |
 
+</details>
+
 #### 🔌 Backend & Deployment (MLOps)
 *High-performance APIs and production-ready inference engines.*
 
 ![Projects](https://img.shields.io/badge/6_Projects-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
+
+<details>
+<summary><strong>📂 View all 6 Backend & Deployment (MLOps) Projects</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -231,22 +239,27 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 | **[Insightify API (NLP)](https://github.com/viochris/Insightify-Sentiment-API)** | NLP / API | FastAPI, Transformers, Pandas | **Dual-Lingual Analytics.** NLP microservice for **English & Indonesian** sentiment using **RoBERTa**. Features **Batch Processing** (Excel/CSV), N-Gram keyword extraction, and automated text statistics. *[Live Demo](https://silvio0-simple-sentiment-analyst.hf.space/docs)* |
 | **[Stunting Prediction API](https://github.com/viochris/API-Stuntify)** | API / MLOps | Flask, Python | **Deployment.** Serving the stunting prediction model as a **RESTful API** for real-time inference using Flask. *[Live Demo](https://silvio0-api-stuntify.hf.space)* |
 
+</details>
+
 #### ⚙️ Automation & Orchestration
 *Scheduled workflows, autonomous bots, and task management systems.*
 
 ![Projects](https://img.shields.io/badge/15_Projects-6D28D9?style=flat-square&logo=prefect&logoColor=white)
 
+<details>
+<summary><strong>📂 View all 15 Automation & Orchestration Projects</strong></summary>
+
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
-| **[NovaCal AI (Stateful Telegram)](https://github.com/viochris/telegram-calendar-ai-bot.git)** | GenAI / Assistant | LangChain, SQL, Gemini Flash | **Stateful Calendar Assistant.** An advanced Telegram bot featuring an SQL-backed conversational memory architecture. Enables natural, multi-turn dialogue for Google Calendar management (CRUD) without losing context between messages. <br>⚠️ *Note: Please read the repository disclaimers. Due to high API quota consumption and memory constraints, this version is highly recommended as an educational resource rather than for daily practical use. For actual daily practical use, please use the **[Stateless Edition](https://github.com/viochris/NovaCal-AI-Telegram.git)**. You can also try the new **[Ephemeral Edition](https://github.com/viochris/NovaCal-Ephemeral-AI.git)** if you want a balanced middle-ground with temporary RAM memory.* |
-| **[NovaCal AI (Ephemeral Telegram)](https://github.com/viochris/NovaCal-Ephemeral-AI.git)** | GenAI / Assistant | LangChain, RAM, Gemini Flash | **Slot-Filling Calendar Assistant.** An optimized Telegram bot utilizing an ephemeral, RAM-based conversational memory. It retains context just long enough to gather missing parameters for a calendar task, then automatically purges its memory upon completion to save API tokens and prevent hallucinations. The ideal middle-ground architecture. |
-| **[NovaCal AI (Stateless Telegram)](https://github.com/viochris/NovaCal-AI-Telegram.git)** | GenAI / Assistant | LangChain, PTB, Gemini Flash | **Zero-Memory Calendar Assistant.** A lightning-fast, stateless Telegram bot utilizing LangChain and Gemini to manage Google Calendar events via strict tool-calling. Optimized for quick, single-turn executions with maximum token efficiency. |
-| **[NovaCal AI (Streamlit Edition)](https://github.com/viochris/NovaCal-AI-Streamlit.git)** | AI Dashboard | Streamlit, LangChain, Gemini | **Interactive AI Calendar Dashboard.** A web-based visual interface for intelligent calendar management. Features a stateful LangChain agent utilizing a session-based conversational memory buffer to handle complex scheduling requests alongside a dynamic UI. *[Live Demo](https://novacal-ai-app.streamlit.app/)* |
-| **[NovaTasks AI (Ephemeral Telegram)](https://github.com/viochris/NovaTasks-AI-Telegram.git)** | GenAI / Assistant | LangChain, RAM, Gemini Flash | **Slot-Filling Tasks Assistant.** A conversational Telegram bot integrated with Google Tasks. Built using LangChain and Google Gemini, it utilizes an ephemeral RAM-based memory architecture to intuitively handle complex, multi-turn to-do list management (CRUD) while aggressively saving API tokens and preventing AI hallucinations. |
-| **[NovaMail AI (Gmail Autoresponder)](https://github.com/viochris/NovaMail-AI-Autoresponder.git)** | GenAI / Email | Gmail API, Gemini Flash, Requests | **Autonomous Inbox Assistant.** An automated bot that continuously checks your Gmail for new messages. It uses Gemini AI to read the emails and automatically send smart, professional replies. It keeps the replies neatly organized in the original email thread and instantly sends you a summary report on Telegram. This is a general-purpose implementation; for further customization, please refer to the repository README. |
-| **[Daily Agenda Broadcaster](https://github.com/viochris/auto-daily-scheduler.git)** | Automation | Python, Google Calendar API | **Scheduled Notification Engine.** An automated workflow that triggers at designated intervals to fetch the day's upcoming events directly from Google Calendar and dispatches a clean, formatted briefing to a designated Telegram chat. |
-| **[AI Vision Generator](https://github.com/viochris/telegram-image-generator.git)** | GenAI / Vision | PTB, Hugging Face, SDXL | **Text-to-Image Telegram Bot.** Integrates with the Hugging Face Inference API (`stabilityai/stable-diffusion-xl-base-1.0`) to instantly render high-quality images based on user text prompts and seamlessly deliver them directly back to the Telegram chat. |
-| **[Conversational AI Interface](https://github.com/viochris/qna-telegram-bot-ptb.git)** | GenAI / Chatbot | PTB, Gemini Flash | **Interactive LLM Bridge.** A streamlined integration bridging Telegram and Google's Gemini model using the `python-telegram-bot` framework. Processes user prompts in real-time and delivers intelligent, generative responses natively within the chat application. Excellent as a foundational learning resource for `python-telegram-bot` (PTB) beginners, demonstrating a clear, end-to-end data flow: capturing user input from Telegram, processing it through the Gemini API, and delivering the generated response directly back to the chat interface. |
+| **[NovaCal AI (Stateful Telegram)](https://github.com/viochris/telegram-calendar-ai-bot)** | GenAI / Assistant | LangChain, SQL, Gemini Flash | **Stateful Calendar Assistant.** An advanced Telegram bot featuring an SQL-backed conversational memory architecture. Enables natural, multi-turn dialogue for Google Calendar management (CRUD) without losing context between messages. <br>⚠️ *Note: Please read the repository disclaimers. Due to high API quota consumption and memory constraints, this version is highly recommended as an educational resource rather than for daily practical use. For actual daily practical use, please use the **[Stateless Edition](https://github.com/viochris/NovaCal-AI-Telegram)**. You can also try the new **[Ephemeral Edition](https://github.com/viochris/NovaCal-Ephemeral-AI)** if you want a balanced middle-ground with temporary RAM memory.* |
+| **[NovaCal AI (Ephemeral Telegram)](https://github.com/viochris/NovaCal-Ephemeral-AI)** | GenAI / Assistant | LangChain, RAM, Gemini Flash | **Slot-Filling Calendar Assistant.** An optimized Telegram bot utilizing an ephemeral, RAM-based conversational memory. It retains context just long enough to gather missing parameters for a calendar task, then automatically purges its memory upon completion to save API tokens and prevent hallucinations. The ideal middle-ground architecture. |
+| **[NovaCal AI (Stateless Telegram)](https://github.com/viochris/NovaCal-AI-Telegram)** | GenAI / Assistant | LangChain, PTB, Gemini Flash | **Zero-Memory Calendar Assistant.** A lightning-fast, stateless Telegram bot utilizing LangChain and Gemini to manage Google Calendar events via strict tool-calling. Optimized for quick, single-turn executions with maximum token efficiency. |
+| **[NovaCal AI (Streamlit Edition)](https://github.com/viochris/NovaCal-AI-Streamlit)** | AI Dashboard | Streamlit, LangChain, Gemini | **Interactive AI Calendar Dashboard.** A web-based visual interface for intelligent calendar management. Features a stateful LangChain agent utilizing a session-based conversational memory buffer to handle complex scheduling requests alongside a dynamic UI. *[Live Demo](https://novacal-ai-app.streamlit.app/)* |
+| **[NovaTasks AI (Ephemeral Telegram)](https://github.com/viochris/NovaTasks-AI-Telegram)** | GenAI / Assistant | LangChain, RAM, Gemini Flash | **Slot-Filling Tasks Assistant.** A conversational Telegram bot integrated with Google Tasks. Built using LangChain and Google Gemini, it utilizes an ephemeral RAM-based memory architecture to intuitively handle complex, multi-turn to-do list management (CRUD) while aggressively saving API tokens and preventing AI hallucinations. |
+| **[NovaMail AI (Gmail Autoresponder)](https://github.com/viochris/NovaMail-AI-Autoresponder)** | GenAI / Email | Gmail API, Gemini Flash, Requests | **Autonomous Inbox Assistant.** An automated bot that continuously checks your Gmail for new messages. It uses Gemini AI to read the emails and automatically send smart, professional replies. It keeps the replies neatly organized in the original email thread and instantly sends you a summary report on Telegram. This is a general-purpose implementation; for further customization, please refer to the repository README. |
+| **[Daily Agenda Broadcaster](https://github.com/viochris/auto-daily-scheduler)** | Automation | Python, Google Calendar API | **Scheduled Notification Engine.** An automated workflow that triggers at designated intervals to fetch the day's upcoming events directly from Google Calendar and dispatches a clean, formatted briefing to a designated Telegram chat. |
+| **[AI Vision Generator](https://github.com/viochris/telegram-image-generator)** | GenAI / Vision | PTB, Hugging Face, SDXL | **Text-to-Image Telegram Bot.** Integrates with the Hugging Face Inference API (`stabilityai/stable-diffusion-xl-base-1.0`) to instantly render high-quality images based on user text prompts and seamlessly deliver them directly back to the Telegram chat. |
+| **[Conversational AI Interface](https://github.com/viochris/qna-telegram-bot-ptb)** | GenAI / Chatbot | PTB, Gemini Flash | **Interactive LLM Bridge.** A streamlined integration bridging Telegram and Google's Gemini model using the `python-telegram-bot` framework. Processes user prompts in real-time and delivers intelligent, generative responses natively within the chat application. Excellent as a foundational learning resource for `python-telegram-bot` (PTB) beginners, demonstrating a clear, end-to-end data flow: capturing user input from Telegram, processing it through the Gemini API, and delivering the generated response directly back to the chat interface. |
 | **[Daily AI News Digest](https://github.com/viochris/daily-ai-news-digest)** | Orchestration | Prefect, DuckDuckGo, Gemini Flash | **Autonomous Intelligence Agent.** A fully automated pipeline that scrapes real-time news via **DuckDuckGo**, synthesizes summaries with **Gemini**, and delivers daily digests to Telegram with fail-fast logic. ⚠️ *Disclaimer: Source links may occasionally be imprecise, increasing the risk of AI hallucinations from short snippets. Always verify facts independently.* |
 | **[Automated Image Pipeline](https://github.com/viochris/automated-image-pipeline)** | Orchestration | Prefect, Hugging Face, GSheets | **Consumer Bot (Art Gen).** The downstream consumer in the *Creative Ecosystem*. It reads prompts from GSheets (fed by either the **[Daily Prompt Generator](https://github.com/viochris/daily-prompt-generator-bot)** or **[Batch Prompt Generator](https://github.com/viochris/daily-batch-prompt-bot)**), generates AI art via Hugging Face, and publishes to Telegram. |
 | **[Daily Prompt Generator](https://github.com/viochris/daily-prompt-generator-bot)** | GenAI / ETL | Prefect, Gemini Flash, GSheets | **Producer Bot (1 Item).** Wakes up daily to craft exactly **1 prompt** using Gemini and logs it to GSheets. Generates 1 prompt per execution. Designed to work with the **[Automated Image Pipeline](https://github.com/viochris/automated-image-pipeline)**. *See [Batch Version](https://github.com/viochris/daily-batch-prompt-bot) if you want to generate 3 prompts per run.* |
@@ -254,10 +267,15 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 | **[Daily Quote Automator (Standard Version)](https://github.com/viochris/trial-simple-quote-bot)** | Automation | Prefect, Gemini, Requests | **Simple HTTP Bot.** A lightweight automation using direct `requests` (Synchronous). Wakes up daily to synthesize developer motivation. *See [PTB Version](https://github.com/viochris/daily-quote-bot-ptb) for the Library implementation.* |
 | **[Daily Quote Bot (PTB Version)](https://github.com/viochris/daily-quote-bot-ptb)** | Automation | Prefect, Gemini, Async | **Library Wrapper Bot.** An alternative implementation using the official `python-telegram-bot` library. *See [Standard Version](https://github.com/viochris/trial-simple-quote-bot) if you prefer the lighter `requests` method.* |
 
+</details>
+
 #### 📊 Data Science (Applied ML & Model Building)
 *In-depth data analysis, model training, NLP implementation, and academic research.*
 
 ![Projects](https://img.shields.io/badge/14_Projects-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
+
+<details>
+<summary><strong>📂 View all 14 Data Science Projects</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -276,18 +294,30 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 | **[Review Sentiment Analyzer](https://github.com/viochris/Simple-Sentiment-Analysis)** | NLP | Transformers, Python | Leveraging **Hugging Face** pre-trained models to accurately classify text sentiment (Positive/Negative). |
 | **[Diabetes Paper Replication](https://github.com/viochris/Diabetes-prediction-project)** | Academic | Python, Pandas | **Research Study.** Replicating a specific research paper's methodology (including its pre-split scaling technique) for comparative analysis. |
 
+</details>
+
 #### 📈 Data Analytics & Visualization
 *Focusing on exploratory data analysis (EDA), business intelligence dashboards, and visual storytelling.*
+
+![Projects](https://img.shields.io/badge/2_Projects-6D28D9?style=flat-square&logo=tableau&logoColor=white)
+
+<details>
+<summary><strong>📂 View all 2 Data Analytics & Visualization Projects</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Supermarket Sales Dashboard](https://public.tableau.com/views/SupermarketSalesDashboard_17081427139270/Dashboard1)** | Retail Analytics | Tableau Public | **Sales & Operations.** Dashboard monitoring Total Sales, COGS, and Customer Ratings across major cities. Features breakdown by **Payment Methods** (E-wallet/Cash) and **Product Line** performance. |
 | **[Bike Sales Dashboard](https://public.tableau.com/views/BikeSalesDashboard_17081369078430/Dashboard1)** | Executive Sales | Tableau Public | **Revenue Tracker.** High-level executive view of Revenue and Unit Sales. Analyzes performance by **US States**, **Brand Names**, and identifies **Top 10 High-Value Customers**. |
 
+</details>
+
 #### 🎨 Vibe Coding Projects
 *Interactive web apps, from front-end-only experiences to full-stack platforms, built end-to-end through "vibe coding" (AI-assisted, prompt-driven development in Google AI Studio with Gemini), showcasing versatility beyond my core Data Science/AI focus.*
 
 ![Projects](https://img.shields.io/badge/12_Projects-A78BFA?style=flat-square&logo=google&logoColor=white)
+
+<details>
+<summary><strong>📂 View all 12 Vibe Coding Projects</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -304,17 +334,24 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 | **[3D ASCII Christmas Tree (Interactive WebGL)](https://github.com/viochris/ascii-christmas-tree-3d)** | Vibe Coding / WebGL | React 19, TypeScript, Three.js, GLSL | **Interactive 3D Particle Experience.** A full-screen 3D ASCII Christmas tree rendered with custom GLSL shaders and selective bloom (`UnrealBloomPass`). Morphs between Rainbow and Classic themes, scatters into a cosmic starfield, cycles six animated 3D ASCII motifs (Fairy, Santa, Reindeer, Sleigh, Bell, Snowflake), launches interactive sky fireworks, traces cursor comets, plays looping *Jingle Bells* audio, and exports clean PNG cards with WhatsApp Open Graph preview support. No backend needed. *[Live Demo](https://ascii-christmas-tree-3d.vercel.app/)* |
 | **[Happy New Year Wonderland (Holiday Greeting Card)](https://github.com/viochris/happy-new-year-wonderland)** | Vibe Coding / Web App | Coming Soon | **Interactive Celebration Card (Coming Soon).** An upcoming interactive New Year greeting card and celebration experience, currently in development. *Coming Soon* |
 
+</details>
+
 #### 🎮 Experimental & Fun Projects
 *Creative coding projects exploring logic flows, real-time communication, and game-like interactions.*
 
 ![Projects](https://img.shields.io/badge/2_Projects-8B5CF6?style=flat-square&logo=probot&logoColor=white)
 
+<details>
+<summary><strong>📂 View all 2 Experimental & Fun Projects</strong></summary>
+
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
 | **[Conversational AI Agent](https://github.com/viochris/Simple-AI-Girlfriend)** | GenAI / Persona | Streamlit, Gemini LLM | **Roleplay Chatbot.** An engaging AI companion simulating a romantic partner using **Google Gemini**, featuring persistent memory and dynamic persona adaptation. |
-| **[Real-time Chat Group](https://github.com/viochris/chat-group.git)** | Social / Socket | Python, Networking | **Multi-User Chat.** A casual project exploring real-time communication and socket programming principles to create a functional group chat environment. |
+| **[Real-time Chat Group](https://github.com/viochris/chat-group)** | Social / Socket | Python, Networking | **Multi-User Chat.** A casual project exploring real-time communication and socket programming principles to create a functional group chat environment. |
 
 > **⚠️ Disclaimer:** These projects are created purely for **educational purposes and fun**. They are provided "as-is" without warranty of any kind. The author is not responsible for any security vulnerabilities, data loss, or misuse resulting from the deployment of this code. **Not intended for production use.**
+
+</details>
 
 ---
 
@@ -343,9 +380,9 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" width="330" height="200" />
-  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/4-productive-time.svg" alt="Productive Time" width="330" height="200" />
-  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" width="330" height="200" />
+  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" width="270" height="165" />
+  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/4-productive-time.svg" alt="Productive Time" width="270" height="165" />
+  <img src="https://raw.githubusercontent.com/viochris/viochris/main/profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" width="270" height="165" />
 </div>
 
 <div align="center">
@@ -360,9 +397,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 ### ⏱️ WakaTime Weekly Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-114%20hrs%2047%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-51%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-114%20hrs%2047%20mins-blue?style=flat) ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-51%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -447,7 +482,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=viochris&theme=react-dark&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=viochris&theme=react-dark&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 <div align="center">
@@ -479,7 +514,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ### 📫 Connect with Me & Resume
 
 <div align="center">
-  <a href="https://github.com/viochris/viochris/raw/main/Silvio Christian, Joe-resume.pdf" target="_blank">
+  <a href="https://github.com/viochris/viochris/raw/main/Silvio%20Christian%2C%20Joe-resume.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Download_CV_(PDF)-ED2224?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Download CV" />
   </a>
   &nbsp;
