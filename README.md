@@ -325,6 +325,8 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 ### ✍️ Latest Blog Posts (Medium)
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 **[Why Your 99% ML Accuracy Is Lying to You &lpar;A Simple Guide to Data Leakage&rpar;](https://medium.com/@silviochristian/why-your-99-ml-accuracy-is-lying-to-you-a-simple-guide-to-data-leakage-fb775784da03?source=rss-f2e3f8063afa------2)** _(Published: Dec 17, 2026)_
+
 - 📝 **[Before You Use AI, Understand This First](https://medium.com/@silviochristian/before-you-use-ai-understand-this-first-875525807755?source=rss-f2e3f8063afa------2)** _(Published: May 29, 2026)_
 
 - 📝 **[Why Label Encoding is Ruining Your ML Models &lpar;And How to Fix It&rpar;](https://medium.com/@silviochristian/why-label-encoding-is-ruining-your-ml-models-and-how-to-fix-it-d83eab34e7f3?source=rss-f2e3f8063afa------2)** _(Published: Apr 19, 2026)_
