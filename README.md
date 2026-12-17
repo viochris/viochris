@@ -52,7 +52,9 @@
   <img src="https://user-images.githubusercontent.com/74038190/212749171-b84692a8-2b04-4e3b-93ca-ac14705da224.gif" width="400" height="260" alt="Real Coding" />
 </div>
 
-I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswantoro (UDINUS)**, Indonesia. My journey is driven by curiosity—turning raw data into meaningful stories. I specialize in mining insights from structured numbers (**Tabular**) and unstructured language (**Text/NLP**).
+I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswantoro (UDINUS)**, Indonesia, with a strong focus on **Data Science, Applied Machine Learning, NLP, and Generative AI**. My work centers on turning raw, messy datasets and unstructured text into reliable, interpretable, and production-ready systems.
+
+Across my projects, I work across the full lifecycle from experimentation to deployment: building leakage-free **Tabular ML** pipelines with imbalance handling and LIME explainability, engineering **Vector, Graph, and Hybrid RAG** architectures with cross-encoder reranking and token/cost benchmarking, orchestrating **Agentic AI & NL2SQL** workflows (LangGraph, LangChain, LlamaIndex, CrewAI), and shipping **FastAPI/Docker** microservices alongside automated **Prefect** and Telegram pipelines. I also write technical articles on **Medium** to break down practical ML pitfalls such as data leakage and encoding mistakes.
 
 ---
 ## 📚 Table of Contents
@@ -79,9 +81,10 @@ I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswan
 
 ### 🧐 What I'm Focusing On
 
-* **Data Science:** Exploratory Data Analysis (EDA), Feature Engineering, and Model Building.
-* **NLP (Natural Language Processing):** Text Classification, Sentiment Analysis, and Language Modeling.
-* **Tabular Data:** Handling imbalanced datasets (SMOTE/SMOTENC), preventing data leakage, and interpretability.
+* **Data Science & Tabular Modeling:** End-to-end Exploratory Data Analysis (EDA), feature engineering, and hyperparameter optimization (Optuna, GridSearchCV, RandomizedSearchCV). I place strong emphasis on strict data-leakage prevention (post-split scaling and resampling), handling class imbalance (SMOTE, SMOTENC, class weighting), and model interpretability using LIME and decision-path visualization.
+* **Natural Language Processing (NLP) & RAG Architectures:** Text classification, bilingual (English and Indonesian) sentiment analysis using Transformer models (RoBERTa, SBERT), and Retrieval-Augmented Generation (RAG) systems. I build and benchmark Vector, Graph (Neo4j), and Hybrid RAG pipelines with Reciprocal Rank Fusion, cross-encoder reranking, persistent PostgreSQL memory, and per-turn token/cost tracking.
+* **Agentic AI, Text-to-SQL & LLMOps:** Designing stateful, cyclic, and ReAct-based agents using LangGraph, LangChain, LlamaIndex, and CrewAI. This includes NL2SQL engines with schema retrieval and self-correction, multimodal video/document Q&A, LiteLLM model fallbacks, and observability/tracing through Arize Phoenix.
+* **MLOps, API Deployment & Workflow Automation:** Serving trained models and RAG engines as validated RESTful APIs using FastAPI, Flask, Pydantic, and Docker (deployed on Hugging Face Spaces and Streamlit Cloud), as well as building scheduled orchestration workflows with Prefect, Telegram bots, and Google Workspace APIs.
 
 ---
 
@@ -158,7 +161,7 @@ I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswan
 </div>
 
 ### 🌱 Currently Exploring & Next on My Radar
-*Technologies I am actively learning and integrating into upcoming projects.*
+*Technologies I am actively learning and integrating into upcoming projects to improve reliability, observability, and interoperability in production AI systems: systematic prompt and pipeline optimization with **DSPy**, end-to-end LLM tracing and evaluation with **Langfuse**, and building standardized Model Context Protocol (MCP) tools and servers with **FastMCP**.*
 
 ![DSPy](https://img.shields.io/badge/DSPy-2A2B2E?style=for-the-badge&logo=python&logoColor=white)
 ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=for-the-badge)
@@ -172,7 +175,7 @@ I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswan
 
 ### 🚀 Featured Projects
 
-Here is a comprehensive list of my Data Science & AI projects, ranging from robust predictive modeling to API deployment and NLP exploration:
+Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, and software engineering projects, organized by domain. It spans academic paper replications, clinical risk models with LIME explainability, multi-architecture RAG benchmarks, LangGraph SQL agents, Dockerized FastAPI microservices, Prefect automation bots, BI dashboards, and interactive web applications. Expand any category below to view the full project table and live demos:
 
 **🌟 Top Repositories:**
 
@@ -191,7 +194,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 <br>
 
 #### 🤖 GenAI & Interactive Applications
-*Interactive AI agents and chatbots powered by RAG and LLMs.*
+*Interactive AI agents, multimodal Q&A systems, and RAG applications built with LlamaIndex, LangGraph, LangChain, CrewAI, ChromaDB Cloud, Neo4j, and PostgreSQL, featuring cross-encoder reranking, Arize Phoenix tracing, and token/cost benchmarking.*
 
 ![Projects](https://img.shields.io/badge/19_Projects-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -223,7 +226,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </details>
 
 #### 🔌 Backend & Deployment (MLOps)
-*High-performance APIs and production-ready inference engines.*
+*High-performance RESTful APIs and production-ready inference engines built with FastAPI, Flask, Pydantic, and Docker, featuring strict vital-sign and schema validation, Swagger UI documentation, LIME explainability endpoints, and Hugging Face Spaces deployments.*
 
 ![Projects](https://img.shields.io/badge/6_Projects-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
 
@@ -242,7 +245,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </details>
 
 #### ⚙️ Automation & Orchestration
-*Scheduled workflows, autonomous bots, and task management systems.*
+*Scheduled Prefect workflows, autonomous Telegram bots (stateful SQL, ephemeral RAM, and stateless architectures), and Google Workspace integrations (Calendar, Tasks, Gmail, and Sheets) for daily briefings, auto-responses, and automated content pipelines.*
 
 ![Projects](https://img.shields.io/badge/15_Projects-6D28D9?style=flat-square&logo=prefect&logoColor=white)
 
@@ -270,7 +273,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </details>
 
 #### 📊 Data Science (Applied ML & Model Building)
-*In-depth data analysis, model training, NLP implementation, and academic research.*
+*In-depth exploratory data analysis, multi-model regression and classification benchmarks, distributed PySpark ALS and SVD recommender systems, clinical risk modeling with SMOTE/SMOTENC and LIME explainability, and academic paper replications.*
 
 ![Projects](https://img.shields.io/badge/14_Projects-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
 
@@ -297,7 +300,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </details>
 
 #### 📈 Data Analytics & Visualization
-*Focusing on exploratory data analysis (EDA), business intelligence dashboards, and visual storytelling.*
+*Interactive Tableau Public business intelligence dashboards focusing on exploratory data analysis (EDA), sales and COGS monitoring, payment method breakdowns, regional performance, and high-value customer segmentation.*
 
 ![Projects](https://img.shields.io/badge/2_Projects-6D28D9?style=flat-square&logo=tableau&logoColor=white)
 
@@ -337,7 +340,7 @@ Here is a comprehensive list of my Data Science & AI projects, ranging from robu
 </details>
 
 #### 🎮 Experimental & Fun Projects
-*Creative coding projects exploring logic flows, real-time communication, and game-like interactions.*
+*Creative and exploratory coding projects investigating stateful LLM persona interactions, real-time multi-user socket networking, and conversational logic flows.*
 
 ![Projects](https://img.shields.io/badge/2_Projects-8B5CF6?style=flat-square&logo=probot&logoColor=white)
 
