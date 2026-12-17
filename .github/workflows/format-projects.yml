@@ -1,0 +1,34 @@
+name: Auto-Format Featured Projects
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/format_projects.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  format-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Format project tables
+        run: python scripts/format_projects.py
+
+      - name: Commit changes if needed
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git diff --quiet README.md || (git add README.md && git commit -m "chore(readme): auto-format featured projects (top 5 + collapse)" && git push)
