@@ -188,11 +188,11 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
   <a href="https://github.com/viochris/InsightSQL-LangGraph-Engine-Web">
     <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/pin/?username=viochris&repo=InsightSQL-LangGraph-Engine-Web&theme=radical&hide_border=true" alt="InsightSQL LangGraph" width="32%" />
   </a>
-  <a href="https://github.com/viochris/auto-readme-generator">
-    <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/pin/?username=viochris&repo=auto-readme-generator&theme=radical&hide_border=true" alt="Auto-README Generator" width="32%" />
+  <a href="https://github.com/viochris/rag-token-benchmark-vector-graph-hybrid">
+    <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/pin/?username=viochris&repo=rag-token-benchmark-vector-graph-hybrid&theme=radical&hide_border=true" alt="RAG Token Benchmark" width="32%" />
   </a>
-  <a href="https://github.com/viochris/Streamlit-SpendSense">
-    <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/pin/?username=viochris&repo=Streamlit-SpendSense&theme=radical&hide_border=true" alt="SpendSense" width="32%" />
+  <a href="https://github.com/viochris/medical-cost-prediction">
+    <img src="https://github-readme-stats-six-psi-931ch0bgi8.vercel.app/api/pin/?username=viochris&repo=medical-cost-prediction&theme=radical&hide_border=true" alt="Medical Cost Prediction" width="32%" />
   </a>
 </div>
 
