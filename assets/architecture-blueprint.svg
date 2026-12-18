@@ -1,0 +1,70 @@
+<svg width="814" height="270" viewBox="0 0 814 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bpBg" x1="0" y1="0" x2="814" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141321" />
+      <stop offset="100%" stop-color="#1a1630" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa" />
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="813" height="269" rx="12" fill="url(#bpBg)" stroke="rgba(167,139,250,0.28)" />
+
+  <!-- Subtle Grid -->
+  <line x1="20" y1="54" x2="794" y2="54" stroke="rgba(167,139,250,0.12)" />
+  <text x="26" y="34" fill="#fe428e" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">
+    END-TO-END AI &amp; ML PIPELINE
+  </text>
+  <text x="788" y="34" text-anchor="end" fill="#a9fef7" font-family="Consolas, monospace" font-size="12">
+    Data → Modeling / RAG → Agents → Production
+  </text>
+
+  <!-- Node A: Raw Data & Docs -->
+  <rect x="24" y="122" width="154" height="68" rx="10" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5" />
+  <text x="101" y="149" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Raw Data &amp; Docs</text>
+  <text x="101" y="169" text-anchor="middle" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11">Tabular, PDF, Video, SQL</text>
+
+  <!-- Arrows A -> B, A -> C -->
+  <path d="M 178 144 C 204 144, 200 104, 224 104" stroke="#a78bfa" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+  <path d="M 178 168 C 204 168, 200 208, 224 208" stroke="#a78bfa" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+
+  <!-- Node B: Leakage-Free ML -->
+  <rect x="228" y="72" width="166" height="64" rx="10" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.5" />
+  <text x="311" y="98" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Leakage-Free ML</text>
+  <text x="311" y="117" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">Post-Split, SMOTE, LIME</text>
+
+  <!-- Node C: RAG Pipelines -->
+  <rect x="228" y="176" width="166" height="64" rx="10" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.5" />
+  <text x="311" y="202" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">RAG Pipelines</text>
+  <text x="311" y="221" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">Vector, Graph, Hybrid</text>
+
+  <!-- Arrows B -> D, C -> E, E -> D -->
+  <path d="M 394 104 L 440 104" stroke="#a78bfa" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+  <path d="M 394 208 L 440 208" stroke="#a78bfa" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+  <path d="M 527 176 L 527 140" stroke="#c4b5fd" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+
+  <!-- Node D: Inference APIs -->
+  <rect x="444" y="72" width="166" height="64" rx="10" fill="#5b21b6" stroke="#c4b5fd" stroke-width="1.5" />
+  <text x="527" y="98" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Inference APIs</text>
+  <text x="527" y="117" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, Arial, sans-serif" font-size="11">FastAPI, Pydantic, Docker</text>
+
+  <!-- Node E: Agentic Orchestration -->
+  <rect x="444" y="176" width="166" height="64" rx="10" fill="#5b21b6" stroke="#c4b5fd" stroke-width="1.5" />
+  <text x="527" y="202" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Agentic Systems</text>
+  <text x="527" y="221" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, Arial, sans-serif" font-size="11">LangGraph, LlamaIndex</text>
+
+  <!-- Arrows D -> G, E -> F -->
+  <path d="M 610 104 L 646 104" stroke="#c4b5fd" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+  <path d="M 610 208 L 646 208" stroke="#c4b5fd" stroke-width="1.8" fill="none" marker-end="url(#arrow)" />
+
+  <!-- Node G: Apps & Automation -->
+  <rect x="650" y="72" width="140" height="64" rx="10" fill="#7c3aed" stroke="#ede9fe" stroke-width="1.5" />
+  <text x="720" y="98" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Apps &amp; Bots</text>
+  <text x="720" y="117" text-anchor="middle" fill="#f5f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">Streamlit, Prefect</text>
+
+  <!-- Node F: LLMOps & Tracing -->
+  <rect x="650" y="176" width="140" height="64" rx="10" fill="#6d28d9" stroke="#ddd6fe" stroke-width="1.5" />
+  <text x="720" y="202" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">LLMOps &amp; Eval</text>
+  <text x="720" y="221" text-anchor="middle" fill="#f5f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">Phoenix, LiteLLM</text>
+</svg>

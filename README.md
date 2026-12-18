@@ -87,24 +87,9 @@ Location:  Semarang, Indonesia (UTC+7)
 
 #### 🗺️ My AI & ML Engineering Blueprint
 
-```mermaid
-flowchart LR
-    A["Raw Data & Documents<br/>(Tabular, PDF, Video, SQL)"] --> B["Leakage-Free ML<br/>(Post-Split Scaling, SMOTE, LIME)"]
-    A --> C["RAG Pipelines<br/>(Vector, Graph, Hybrid + Rerank)"]
-    B --> D["Inference APIs<br/>(FastAPI, Pydantic, Docker)"]
-    C --> E["Agentic Orchestration<br/>(LangGraph, LlamaIndex, CrewAI)"]
-    E --> D
-    E --> F["LLMOps & Tracing<br/>(Arize Phoenix, LiteLLM, Postgres)"]
-    D --> G["Apps & Automation<br/>(Streamlit, Prefect, Telegram)"]
-
-    style A fill:#2e1065,stroke:#a78bfa,color:#ffffff
-    style B fill:#4c1d95,stroke:#a78bfa,color:#ffffff
-    style C fill:#4c1d95,stroke:#a78bfa,color:#ffffff
-    style D fill:#5b21b6,stroke:#c4b5fd,color:#ffffff
-    style E fill:#5b21b6,stroke:#c4b5fd,color:#ffffff
-    style F fill:#6d28d9,stroke:#ddd6fe,color:#ffffff
-    style G fill:#7c3aed,stroke:#ede9fe,color:#ffffff
-```
+<div align="center">
+  <img src="https://raw.githubusercontent.com/viochris/viochris/main/assets/architecture-blueprint.svg" alt="My AI & ML Engineering Blueprint" width="100%" />
+</div>
 
 ---
 
