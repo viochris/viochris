@@ -116,23 +116,23 @@ Location:  Semarang, Indonesia (UTC+7)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=xgboost&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRsNi41IDhMNCAyMGgzLjVsNC41LTUuN0wxNi41IDIwSDIwbC02LjUtOEwyMCA0aC0zLjVMMTIgOS43IDcuNSA0SDR6Ii8+PC9zdmc+)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMyAyTDQgMTRoNmwtMSA4IDktMTJoLTZsMS04eiIvPjwvc3ZnPg==)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxwYXRoIGQ9Ik00IDRsNCA0aDhsNC00djEyYTQgNCAwIDAgMS00IDRIOGE0IDQgMCAwIDEtNC00VjR6bTUgOGExLjUgMS41IDAgMSAwIDAgMyAxLjUgMS41IDAgMCAwIDAtM3ptNiAwYTEuNSAxLjUgMCAxIDAgMCAzIDEuNSAxLjUgMCAwIDAgMC0zeiIvPjwvc3ZnPg==)
 
 **NLP, GenAI & LLMOps:**
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYTEwIDEwIDAgMSAwIDEwIDEwaC0zYTcgNyAwIDEgMS0yLjA1LTQuOTVMMTQgMTBoOFYybC0yLjkgMi45QTkuOTYgOS45NiAwIDAgMCAxMiAyeiIvPjwvc3ZnPg==)
 ![Hugging Face](https://img.shields.io/badge/-HuggingFace-FDEE21?style=for-the-badge&logo=HuggingFace&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=LangChain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6E56CF?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6E56CF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03IDNoM3Y2aDRWM2gzdjhsLTIgMnY4aC0ydi01aC0ydjVIOXYtOGwtMi0yVjN6Ii8+PC9zdmc+)
 ![CrewAI](https://img.shields.io/badge/CrewAI-0769AD?style=for-the-badge&logo=probot&logoColor=white)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-1A9E38?style=for-the-badge)
-![Phoenix Arize](https://img.shields.io/badge/Phoenix%20Arize-E15E28?style=for-the-badge)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-1A9E38?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAybDIuNCA3LjJIMjJsLTYgNC42IDIuMyA3LjJMMTIgMTYuNiA1LjcgMjFsMi4zLTcuMi02LTQuNmg3LjZMMTIgMnoiLz48L3N2Zz4=)
+![Phoenix Arize](https://img.shields.io/badge/Phoenix%20Arize-E15E28?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyYzIgMyAyIDYgMCA5IDMtMSA2LTQgNy03IDIgNCAxIDktMyAxMiAyIDEgMyAzIDIgNi0zLTItNS0yLTYtNC0xIDItMyAyLTYgNC0xLTMgMC01IDItNi00LTMtNS04LTMtMTIgMSAzIDQgNiA3IDctMi0zLTItNiAwLTl6Ii8+PC9zdmc+)
 ![FAISS](https://img.shields.io/badge/FAISS-092E20?style=for-the-badge&logo=meta&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAybDcgNi03IDQtNy00IDctNnptLTcgOWw3IDQgNy00djRsLTcgNC03LTR2LTR6bTAgNmw3IDQgNy00djJsLTcgNC03LTR2LTJ6Ii8+PC9zdmc+)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjYiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDl2NGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjljLTEuNyAxLjItNC42IDItOCAycy02LjMtLjgtOC0yem0wIDZ2NGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zdi00Yy0xLjcgMS4yLTQuNiAyLTggMnMtNi4zLS44LTgtMnoiLz48L3N2Zz4=)
 
 **Web Frameworks & UI:**
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -150,11 +150,11 @@ Location:  Semarang, Indonesia (UTC+7)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
 **Data Analytics & Visualization:**
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAyaDJ2M2gzdjJoLTN2M2gtMlY3SDhWNWgzVjJ6bTAgMTJoMnYzaDN2MmgtM3YzaC0ydi0zSDh2LTJoM3YtM3pNNCA4aDJ2MmgydjJINnYySDR2LTJIMnYtMmgyVjh6bTE0IDBoMnYyaDJ2MmgtMnYyaC0ydi0yaC0ydi0yaDJWOHoiLz48L3N2Zz4=)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxyZWN0IHg9IjMiIHk9IjEzIiB3aWR0aD0iNCIgaGVpZ2h0PSI4IiByeD0iMSIvPjxyZWN0IHg9IjEwIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgcng9IjEiLz48cmVjdCB4PSIxNyIgeT0iNCIgd2lkdGg9IjQiIGhlaWdodD0iMTciIHJ4PSIxIi8+PC9zdmc+)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDNoMTZhMSAxIDAgMCAxIDEgMXYxNmExIDEgMCAwIDEtMSAxSDRhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTF6bTMuNSA1bDMgNC0zIDRoMi40bDEuOS0yLjdMMTMuNyAxNmgyLjRsLTMtNCAzLTRoLTIuNGwtMS45IDIuN0w5LjkgOEg3LjV6Ii8+PC9zdmc+)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iYmxhY2siPjxwYXRoIGQ9Ik0zIDNoMnYxNmgxNnYySDNWM3ptNCAxMmw0LTUgNCAzIDUtNyAxLjYgMS4yTDE1LjMgMTZsLTQtMy0zLjEgMy45TDcgMTV6Ii8+PC9zdmc+)
 ![Seaborn](https://img.shields.io/badge/Seaborn-444876?style=for-the-badge&logo=python&logoColor=white)
 
 **Environment & Tools:**
@@ -162,7 +162,7 @@ Location:  Semarang, Indonesia (UTC+7)
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNyAybDUgMi41djE1TDE3IDIybC05LTgtNCAzLTItMS41IDMuNS0zLjVMMiA4LjUgNCA3bDQgMyA5LTh6bTAgNC4yTDExLjIgMTIgMTcgMTcuOFY2LjJ6Ii8+PC9zdmc+)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Firebase Studio (IDX)](https://img.shields.io/badge/Firebase_Studio_(IDX)-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
@@ -328,7 +328,7 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 #### 📈 Data Analytics & Visualization
 *Interactive Tableau Public business intelligence dashboards focusing on exploratory data analysis (EDA), sales and COGS monitoring, payment method breakdowns, regional performance, and high-value customer segmentation.*
 
-![Projects](https://img.shields.io/badge/2_Projects-6D28D9?style=flat-square&logo=tableau&logoColor=white)
+![Projects](https://img.shields.io/badge/2_Projects-6D28D9?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAyaDJ2M2gzdjJoLTN2M2gtMlY3SDhWNWgzVjJ6bTAgMTJoMnYzaDN2MmgtM3YzaC0ydi0zSDh2LTJoM3YtM3pNNCA4aDJ2MmgydjJINnYySDR2LTJIMnYtMmgyVjh6bTE0IDBoMnYyaDJ2MmgtMnYyaC0ydi0yaC0ydi0yaDJWOHoiLz48L3N2Zz4=)
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
