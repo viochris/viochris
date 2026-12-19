@@ -43,6 +43,8 @@ I am a 7th-semester Informatics Engineering student at **Universitas Dian Nuswan
 
 Across my projects, I work across the full lifecycle from experimentation to deployment: building leakage-free **Tabular ML** pipelines with imbalance handling and LIME explainability, engineering **Vector, Graph, and Hybrid RAG** architectures with cross-encoder reranking and token/cost benchmarking, orchestrating **Agentic AI & NL2SQL** workflows (LangGraph, LangChain, LlamaIndex, CrewAI), and shipping **FastAPI/Docker** microservices alongside automated **Prefect** and Telegram pipelines. I also write technical articles on **Medium** to break down practical ML pitfalls such as data leakage and encoding mistakes.
 
+> 🌐 **Explore more:** Visit **[silvio-ai-portfolio.vercel.app](https://silvio-ai-portfolio.vercel.app/)** for full project breakdowns, interactive demos, publications, and credentials.
+
 ```yaml
 # $ neofetch --vio
 Host:      Universitas Dian Nuswantoro (7th Semester)
@@ -114,6 +116,9 @@ Location:  Semarang, Indonesia (UTC+7)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC4E20?style=for-the-badge&logo=xgboost&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
 
 **NLP, GenAI & LLMOps:**
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
@@ -141,6 +146,8 @@ Location:  Semarang, Indonesia (UTC+7)
 
 **Databases:**
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
 **Data Analytics & Visualization:**
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
