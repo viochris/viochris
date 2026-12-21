@@ -431,40 +431,40 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 ### ⏱️ WakaTime Weekly Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-115%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-115%20hrs%2042%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-51%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 420.5 kB Used in GitHub's Storage 
+> 📦 436.4 kB Used in GitHub's Storage 
  > 
-> 🏆 1,334 Contributions in the Year 2026
+> 🏆 1,362 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 104 Public Repositories 
+> 📜 105 Public Repositories 
  > 
 > 🔑 11 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                546 commits         ████████░░░░░░░░░░░░░░░░░   32.85 % 
-🌆 Daytime                900 commits         ██████████████░░░░░░░░░░░   54.15 % 
-🌃 Evening                215 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
+🌞 Morning                559 commits         ████████░░░░░░░░░░░░░░░░░   33.10 % 
+🌆 Daytime                914 commits         ██████████████░░░░░░░░░░░   54.11 % 
+🌃 Evening                215 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
 🌙 Night                  1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   203 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-Tuesday                  196 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.79 % 
-Wednesday                258 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-Thursday                 245 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Friday                   319 commits         █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Saturday                 248 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-Sunday                   193 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+Monday                   213 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+Tuesday                  196 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+Wednesday                258 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+Thursday                 245 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
+Friday                   319 commits         █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
+Saturday                 248 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
+Sunday                   210 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
 ```
 
 
@@ -474,16 +474,17 @@ Sunday                   193 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Python                   1 min               █████████████████████████   100.00 % 
+Python                   20 mins             ██████████████████████░░░   89.31 % 
+Text                     2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
 
 🔥 Editors: 
-VS Code                  1 min               █████████████████████████   100.00 % 
+VS Code                  23 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ai-resep                 1 min               █████████████████████████   100.00 % 
+ai-resep                 23 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 min               █████████████████████████   100.00 % 
+Linux                    23 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -495,17 +496,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   58 repos            ██████████████░░░░░░░░░░░   54.72 % 
-Jupyter Notebook         16 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
-TypeScript               13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
-Swift                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
-JavaScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+Python                   59 repos            ██████████████░░░░░░░░░░░   55.14 % 
+Jupyter Notebook         16 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+TypeScript               13 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+Swift                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+JavaScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 ```
 
 
 
 
- Last Updated on 20/12/2026 02:58:58 UTC
+ Last Updated on 21/12/2026 03:18:45 UTC
 <!--END_SECTION:waka-->
 
 <br>
