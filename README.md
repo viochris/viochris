@@ -386,6 +386,8 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 ### ✍️ Latest Blog Posts (Medium)
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 **[Why 99% Accuracy Can Still Be Useless &lpar;Accuracy, Precision, Recall, and F1 Score Explained&rpar;](https://blog.cubed.run/why-99-accuracy-can-still-be-useless-accuracy-precision-recall-and-f1-score-explained-f729ad7f2025?source=rss-f2e3f8063afa------2)** _(Published: Dec 21, 2026)_
+
 - 📝 **[Python vs. JavaScript vs. C++ &lpar;A Beginner&#39;s Side-by-Side Guide to Coding Basics&rpar;](https://blog.cubed.run/python-vs-javascript-vs-c-a-beginners-side-by-side-guide-to-coding-basics-f3a025e504eb?source=rss-f2e3f8063afa------2)** _(Published: Dec 18, 2026)_
 
 - 📝 **[Why Your 99% ML Accuracy Is Lying to You &lpar;A Simple Guide to Data Leakage&rpar;](https://blog.cubed.run/why-your-99-ml-accuracy-is-lying-to-you-a-simple-guide-to-data-leakage-fb775784da03?source=rss-f2e3f8063afa------2)** _(Published: Dec 17, 2026)_
