@@ -375,6 +375,8 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 ### ✍️ Latest Blog Posts (Medium)
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 **[Mean, Median, or Mode? How to Handle Missing Values Without Ruining Your Data](https://blog.cubed.run/mean-median-or-mode-how-to-handle-missing-values-without-ruining-your-data-be4f80440dd2?source=rss-f2e3f8063afa------2)** _(Published: Dec 26, 2026)_
+
 - 📝 **[5 Rules I Follow When Vibe Coding &lpar;So My Project Does Not Break&rpar;](https://blog.cubed.run/5-rules-i-follow-when-vibe-coding-so-my-project-does-not-break-351adb8fa619?source=rss-f2e3f8063afa------2)** _(Published: Dec 23, 2026)_
 
 - 📝 **[Why 99% Accuracy Can Still Be Useless &lpar;Accuracy, Precision, Recall, and F1 Score Explained&rpar;](https://blog.cubed.run/why-99-accuracy-can-still-be-useless-accuracy-precision-recall-and-f1-score-explained-f729ad7f2025?source=rss-f2e3f8063afa------2)** _(Published: Dec 21, 2026)_
@@ -382,8 +384,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 - 📝 **[Python vs. JavaScript vs. C++ &lpar;A Beginner&#39;s Side-by-Side Guide to Coding Basics&rpar;](https://blog.cubed.run/python-vs-javascript-vs-c-a-beginners-side-by-side-guide-to-coding-basics-f3a025e504eb?source=rss-f2e3f8063afa------2)** _(Published: Dec 18, 2026)_
 
 - 📝 **[Why Your 99% ML Accuracy Is Lying to You &lpar;A Simple Guide to Data Leakage&rpar;](https://blog.cubed.run/why-your-99-ml-accuracy-is-lying-to-you-a-simple-guide-to-data-leakage-fb775784da03?source=rss-f2e3f8063afa------2)** _(Published: Dec 17, 2026)_
-
-- 📝 **[Before You Use AI, Understand This First](https://blog.cubed.run/before-you-use-ai-understand-this-first-875525807755?source=rss-f2e3f8063afa------2)** _(Published: May 29, 2026)_
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
