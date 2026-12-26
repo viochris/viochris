@@ -298,7 +298,7 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 #### 📊 Data Science (Applied ML & Model Building)
 *In-depth exploratory data analysis, multi-model regression and classification benchmarks, distributed PySpark ALS and SVD recommender systems, clinical risk modeling with SMOTE/SMOTENC and LIME explainability, and academic paper replications.*
 
-![Projects](https://img.shields.io/badge/14_Projects-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
+![Projects](https://img.shields.io/badge/16_Projects-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -309,7 +309,7 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[Maternal Health Risk (Streamlit)](https://github.com/viochris/Maternal-Health-Risk-Streamlit)** | Tabular / App | Streamlit, CatBoost, LIME | **Dual-Architecture Demo App.** Two parallel Streamlit dashboards for the same risk model: a self-contained version running inference in-process, and a client version consuming a separate FastAPI backend, illustrating monolithic vs. decoupled deployment patterns side by side. |
 
 <details>
-<summary><strong>📂 Show 9 more Data Science (Applied ML & Model Building) (14 total)</strong></summary>
+<summary><strong>📂 Show 11 more Data Science (Applied ML & Model Building) (16 total)</strong></summary>
 
 | Project Name | Domain | Key Tech | Description |
 | :--- | :---: | :---: | :--- |
@@ -321,6 +321,8 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[Diabetes Prediction (Robust)](https://github.com/viochris/Diabetes-prediction-fine-tuned-project)** | Tabular | XGBoost, GridSearchCV, SMOTE, Streamlit | **Recall-Tuned Screening Model.** Benchmarked 6 classifiers on the Pima Indians dataset with scaling and SMOTE applied *after* splitting, tuned XGBoost across 216 configurations via GridSearchCV for recall (79.6% diabetic recall), and served it in a Streamlit app. *[Kaggle Notebook](https://www.kaggle.com/code/viochristian/ml-prediction-diabetic-fine-tune-code)* |
 | **[Stunting Analysis](https://github.com/viochris/Stunting-prediction-project)** | Tabular | Decision Tree, SMOTE-NC, Streamlit | **Stunting Status Classifier.** Compared 6 ML models with **SMOTE-NC** for imbalanced child growth data, tuned an unpruned Decision Tree with tree visualization, and deployed a Streamlit app predicting four stunting classes. *(Trained on synthetic data; educational demo only)*. *[Live Demo](https://stunting-prediction-project.streamlit.app/)* \| *[Kaggle Notebook](https://www.kaggle.com/code/viochristian/stunting-prediction)* |
 | **[Review Sentiment Analyzer](https://github.com/viochris/Simple-Sentiment-Analysis)** | NLP | RoBERTa, LIME, Streamlit, Plotly | **Multilingual Sentiment Analyzer.** Streamlit app using pre-trained Hugging Face **RoBERTa** models for English and Indonesian to classify reviews into Positive, Neutral, or Negative, with **LIME** word-level explanations and batch CSV/Excel analysis. *[Live Demo](https://simple-sentiment-analysis-web.streamlit.app/)* |
+| **[IMDb Sentiment Analyzer (LSTM vs. RoBERTa)](https://github.com/viochris/imdb-sentiment-lstm-roberta-streamlit)** | NLP / App | PyTorch, RoBERTa, TensorFlow, LSTM, Streamlit | **Dual-Model Sentiment Comparator.** Streamlit app labeling English IMDb movie reviews (Positive/Negative) with a selectable **Bidirectional LSTM** (GloVe embeddings) or fine-tuned **RoBERTa** transformer from Hugging Face, supporting single-review checks, batch CSV/Excel processing, interactive Plotly dashboards, and CSV export. *[Live Demo](https://imdb-sentiment-lstm-roberta-app.streamlit.app/)* |
+| **[IMDb Sentiment Analyzer (LSTM)](https://github.com/viochris/imdb-sentiment-lstm-streamlit)** | NLP / App | TensorFlow, Keras, Bidirectional LSTM, Streamlit | **Lightweight Sentiment Classifier.** Self-contained Streamlit edition running a local **Bidirectional LSTM** with GloVe embeddings (88.47% test accuracy) for single-review and batch CSV/Excel sentiment analysis with interactive Plotly charts and CSV export. No external model download or API key needed. *[Live Demo](https://imdb-sentiment-lstm-app.streamlit.app/)* |
 | **[Diabetes Paper Replication](https://github.com/viochris/diabetes-prediction-paper-replication)** | Academic | Random Forest, SMOTE, Streamlit | **Research Study Replication.** Replicates a published diabetes prediction workflow on the Pima Indians dataset (comparing 5 classifiers across 8 splits with global scaling & SMOTE to study data leakage), served via a Streamlit app. *[Kaggle Notebook](https://www.kaggle.com/code/viochristian/ml-prediction-diabetic-code)* |
 
 </details>
