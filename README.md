@@ -69,7 +69,6 @@ Location:  Semarang, Indonesia (UTC+7)
   - [📊 Data Science (Applied ML & Model Building)](#-data-science-applied-ml--model-building)
   - [📈 Data Analytics & Visualization](#-data-analytics--visualization)
   - [🎨 Vibe Coding Projects](#-vibe-coding-projects)
-  - [🎮 Experimental & Fun Projects](#-experimental--fun-projects)
 - [✍️ Latest Blog Posts](#%EF%B8%8F-latest-blog-posts-medium)
 - [📈 GitHub Stats](#-github-stats)
 - [📫 Connect with Me & Resume](#-connect-with-me--resume)
@@ -364,18 +363,6 @@ Here is a comprehensive collection of my Data Science, Machine Learning, GenAI, 
 | **[Happy New Year Wonderland (Holiday Greeting Card)](https://github.com/viochris/happy-new-year-wonderland)** | Vibe Coding / Web App | React 19, TypeScript, Tailwind CSS v4, GSAP | **Interactive New Year Celebration Theater.** A multi-stage New Year greeting experience featuring a live January 1 midnight countdown, dual-layer HTML5 Canvas fireworks, looping worldwide fireworks video reels, floating sky lanterns (`localStorage`), rooftop companion mascots, Web Audio synthesis, and shareable WhatsApp keepsake greeting cards with URL-encoded personalization. No backend needed. *[Live Demo](https://happy-new-year-wonderland-xmar.vercel.app/)* |
 
 </details>
-
-#### 🎮 Experimental & Fun Projects
-*Creative and exploratory coding projects investigating stateful LLM persona interactions, real-time multi-user socket networking, and conversational logic flows.*
-
-![Projects](https://img.shields.io/badge/2_Projects-8B5CF6?style=flat-square&logo=probot&logoColor=white)
-
-| Project Name | Domain | Key Tech | Description |
-| :--- | :---: | :---: | :--- |
-| **[Conversational AI Agent](https://github.com/viochris/Simple-AI-Girlfriend)** | GenAI / Persona | Streamlit, Gemini LLM | **Roleplay Chatbot.** An engaging AI companion simulating a romantic partner using **Google Gemini**, featuring persistent memory and dynamic persona adaptation. |
-| **[Real-time Chat Group](https://github.com/viochris/chat-group)** | Social / Socket | Python, Networking | **Multi-User Chat.** A casual project exploring real-time communication and socket programming principles to create a functional group chat environment. |
-
-> **⚠️ Disclaimer:** These projects are created purely for **educational purposes and fun**. They are provided "as-is" without warranty of any kind. The author is not responsible for any security vulnerabilities, data loss, or misuse resulting from the deployment of this code. **Not intended for production use.**
 
 <!-- PROJECTS:END -->
 
